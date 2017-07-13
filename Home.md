@@ -1,6 +1,9 @@
 Welcome to the Lung-Lauren-webdev wiki!
+
 Created by Lauren Lung
+
 Undergraduate Student
+
 This is a project for my WebDev class
 
 https://webdev-summer2-2017.herokuapp.com/
